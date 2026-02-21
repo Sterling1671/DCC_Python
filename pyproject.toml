@@ -1,0 +1,28 @@
+[project]
+name = "dcc-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "attrs>=25.4.0",
+    "numpy>=2.4.2",
+    "tcod>=20.0.0",
+]
+
+[tool.ruff]
+# Target Python version
+target-version = "py310"
+# Line length standard (industry usually uses 88 or 100)
+line-length = 100
+
+[tool.ruff.lint]
+# Enable specific rules: 
+# E = Error, F = Pyflakes (logic), I = Isort (import sorting)
+select = ["E", "F", "I"]
+# Automatically fix what can be fixed
+fixable = ["ALL"]
+
+[tool.ruff.format]
+# Ruff also has a built-in formatter that replaces 'Black'
+quote-style = "double"
